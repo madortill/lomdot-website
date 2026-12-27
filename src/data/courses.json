@@ -2187,5 +2187,37 @@
     "url": "https://mador-till-prod.github.io/ctc-site/",
     "cover": "assets/course-covers/ctc-site.png",
     "repository": "https://github.com/mador-till-prod/ctc-site"
+  },
+  {
+    "id": "lomdat-memorial-service",
+    "title": "לומדת נוהל תיאום אזכרה",
+    "developer": "צאלה בלמקר",
+    "baseId": "bhd11",
+    "baseName": "בה״ד 11",
+    "year": 2026,
+    "completionDate": "2026-12-14",
+    "platforms": [
+      "desktop"
+    ],
+    "description": " לומדה נוהל תיאום אזכרה עבור השלמת קצונת קציני נפגעים בבה״ד 11",
+    "url": "https://lomdat-memorial-service.pages.dev/",
+    "cover": "assets/course-covers/lomdat-memorial-service.png",
+    "repository": "https://lomdat-memorial-service.pages.dev/"
+  },
+  {
+    "id": "lomdat-first-year",
+    "title": "לומדת שנת האבל הראשונה",
+    "developer": "ירין חנה טובול",
+    "baseId": "bhd11",
+    "baseName": "בה״ד 11",
+    "year": 2026,
+    "completionDate": "2026-12-14",
+    "platforms": [
+      "desktop"
+    ],
+    "description": "לומדה נוהל שנת האבל הראשונה עבור השלמת קצונת קציני נפגעים בבה״ד 11",
+    "url": "https://lomdat-first-year.pages.dev/",
+    "cover": "assets/course-covers/lomdat-first-year.png",
+    "repository": "https://lomdat-first-year.pages.dev"
   }
 ]
